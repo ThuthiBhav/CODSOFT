@@ -1,0 +1,33 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:#6a5844;
+}
+header{
+    background-color: #6a5844;
+    color: white;
+    padding: 1rem;
+    
+    text-align: center;
+}
+nav a{
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+}
+section{
+    background: #1e3530;
+    margin: 16px auto;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    
+
+}
+footer{
+    background-color: #333;
+    color: white;
+    padding: 16px;
+    text-align: center;
+}

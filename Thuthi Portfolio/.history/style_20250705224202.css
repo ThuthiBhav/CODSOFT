@@ -1,0 +1,73 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:black;
+}
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #005250;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+ }
+
+nav {
+  display: flex;
+  gap: 20px; 
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section{
+    /* background: #1e3530;
+    margin: 16px auto;
+    padding: 32px; */
+    color: white;
+    /* border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.9); */
+    }
+
+#home {
+  background-image: url("coding screen.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 4rem;
+  height: 80vh; 
+  z-index: 1;
+  overflow: hidden;
+}
+
+/* Add black overlay + blur using pseudo-element */
+#home::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.); /* Black overlay with transparency */
+  backdrop-filter: blur(4px); /* Blur effect */
+  z-index: -1;
+}
+  
+
+footer{
+    background-color: #333;
+    color: white;
+    padding: 16px;
+    text-align: center;
+}
